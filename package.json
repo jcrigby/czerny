@@ -1,0 +1,9 @@
+{
+  "name": "czerny",
+  "private": true,
+  "description": "Piano theory drills answered over MIDI. Dev-only: the app itself needs no install or build.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}
